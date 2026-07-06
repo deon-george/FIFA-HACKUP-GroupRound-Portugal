@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Football Jersey Store</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="main-header">
+  <div class="logo">
+    <i class="fa-regular fa-futbol logo-icon"></i>
+    <div class="logo-text">
+      <span class="logo-top">FOOTBALL</span>
+      <span class="logo-bottom">JERSEY STORE</span>
+    </div>
+  </div>
+  <nav class="nav-links">
+    <a href="#" class="active">HOME</a>
+    <a href="#about-us">ABOUT US</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+  <a href="#order-section" class="cart-icon" style="color: inherit;">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span class="cart-badge">0</span>
+  </a>
+</header>
+
+<section class="hero">
+  <video autoplay loop muted playsinline class="hero-video">
+    <source src="video/video2.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h3 class="hero-subtitle">WEAR YOUR PRIDE</h3>
+    <h1 class="hero-title">OFFICIAL CLUB<br><span>JERSEYS</span></h1>
+    <p class="hero-text">100% Original Jerseys. Premium Quality.<br>Show your passion. Support your club.</p>
+    <a href="#" class="hero-btn"><i class="fa-solid fa-shield-halved"></i> OFFICIAL MERCHANDISE</a>
+  </div>
+</section>
+
+<section class="bestsellers">
+  <div class="section-title">
+    <div class="line"></div>
+    <h2>OUR BESTSELLERS</h2>
+    <div class="line"></div>
+  </div>
+  <div class="section-icon-wrapper">
+    <i class="fa-regular fa-futbol section-icon"></i>
+  </div>
+
+  <main class="grid">
+    <div class="card" data-name="Manchester City Jersey">
+      <div class="badge blue">NEW</div>
+      <div class="img-wrapper">
+        <img src="img/mancity.jpg" alt="Manchester City Jersey">
+      </div>
+      <div class="card-info">
+        <div class="club-title">
+          <img src="https://upload.wikimedia.org/wikipedia/en/e/eb/Manchester_City_FC_badge.svg" class="club-logo" alt="City Logo">
+          <div class="club-details">
+            <h3>MANCHESTER CITY</h3>
+            <p class="jersey-type">Home Jersey 2024/25</p>
+          </div>
+        </div>
+        <p class="price">₹4,999</p>
+        
+        <div class="size-selector">
+          <p class="size-label">CHOOSE SIZE</p>
+          <div class="sizes">
+            <button class="size-btn">S</button>
+            <button class="size-btn active">M</button>
+            <button class="size-btn">L</button>
+            <button class="size-btn">XL</button>
+          </div>
+        </div>
+        
+        <button class="add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> ADD TO CART</button>
+      </div>
+    </div>
+
+    <div class="card" data-name="Real Madrid Jersey">
+      <div class="badge black">NEW</div>
+      <div class="img-wrapper">
+        <img src="img/realmadrid.jpg" alt="Real Madrid Jersey">
+      </div>
+      <div class="card-info">
+        <div class="club-title">
+          <img src="https://upload.wikimedia.org/wikipedia/en/5/56/Real_Madrid_CF.svg" class="club-logo" alt="Madrid Logo">
+          <div class="club-details">
+            <h3>REAL MADRID</h3>
+            <p class="jersey-type">Home Jersey 2024/25</p>
+          </div>
+        </div>
+        <p class="price">₹5,499</p>
+        
+        <div class="size-selector">
+          <p class="size-label">CHOOSE SIZE</p>
+          <div class="sizes">
+            <button class="size-btn">S</button>
+            <button class="size-btn active">M</button>
+            <button class="size-btn">L</button>
+            <button class="size-btn">XL</button>
+          </div>
+        </div>
+        
+        <button class="add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> ADD TO CART</button>
+      </div>
+    </div>
+
+    <div class="card" data-name="FC Barcelona Jersey">
+      <div class="badge red">NEW</div>
+      <div class="img-wrapper">
+        <img src="img/barcelona.jpg" alt="FC Barcelona Jersey">
+      </div>
+      <div class="card-info">
+        <div class="club-title">
+          <img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" class="club-logo" alt="Barcelona Logo">
+          <div class="club-details">
+            <h3>FC BARCELONA</h3>
+            <p class="jersey-type">Home Jersey 2024/25</p>
+          </div>
+        </div>
+        <p class="price">₹5,199</p>
+        
+        <div class="size-selector">
+          <p class="size-label">CHOOSE SIZE</p>
+          <div class="sizes">
+            <button class="size-btn">S</button>
+            <button class="size-btn active">M</button>
+            <button class="size-btn">L</button>
+            <button class="size-btn">XL</button>
+          </div>
+        </div>
+        
+        <button class="add-to-cart-btn"><i class="fa-solid fa-cart-plus"></i> ADD TO CART</button>
+      </div>
+    </div>
+  </main>
+</section>
+
+<section id="about-us" class="about-us-section">
+  <div class="about-us-container">
+    <h2>ABOUT US</h2>
+    <div class="line"></div>
+    <p>Welcome to Football Jersey Store, your ultimate destination for authentic and high-quality football jerseys. We are dedicated to providing fans worldwide with the best merchandise from top clubs.</p>
+    <p><strong>Raw Data:</strong> Over 10,000+ happy customers, 50+ partner clubs, 100% authentic materials.</p>
+  </div>
+</section>
+
+<section id="customer-service" class="about-us-section" style="background-color: var(--bg-light);">
+  <div class="about-us-container">
+    <h2>CUSTOMER SERVICE</h2>
+    <div class="line"></div>
+    <p>Welcome to our Customer Service portal. Here you can find raw data regarding our policies and procedures to ensure you have a seamless shopping experience.</p>
+    <p><strong>Shipping & Delivery:</strong> We offer worldwide shipping with estimated delivery times between 5-10 business days. Expedited options are available at checkout.</p>
+    <p><strong>Returns & Exchanges:</strong> Items can be returned or exchanged within 30 days of receipt, provided they are in their original condition with all tags attached.</p>
+    <p><strong>FAQs & Policies:</strong> For privacy concerns, terms of service, and frequently asked questions, please refer to our comprehensive digital handbook.</p>
+  </div>
+</section>
+
+<section id="order-section" class="order-section" style="background-color: #fff;">
+  <div class="order-container">
+    <h2>PLACE YOUR ORDER</h2>
+    <div class="line"></div>
+    
+    <div class="order-layout">
+      <!-- Order Summary -->
+      <div class="order-summary" id="order-summary">
+        <h3>Cart Summary</h3>
+        <p class="empty-cart-msg" id="empty-cart-msg">Your cart is currently empty.</p>
+        <div id="cart-items-container"></div>
+        <div class="order-total" id="order-total" style="display: none;">
+          <h4>Total: <span id="total-price">₹0</span></h4>
+        </div>
+      </div>
+
+      <!-- Order Details Form -->
+      <div class="order-details-form">
+        <h3>Shipping & Payment</h3>
+        <form class="order-form" id="order-form">
+          <div class="order-meta">
+            <p><strong>Order ID:</strong> <span id="order-id"></span></p>
+            <p><strong>Est. Delivery:</strong> <span id="delivery-date"></span></p>
+          </div>
+          <input type="text" placeholder="Full Name" required>
+          <input type="email" placeholder="Email Address" required>
+          <textarea placeholder="Shipping Address" rows="3" required></textarea>
+          
+          <select class="payment-method" required>
+            <option value="" disabled selected>Select Payment Mode</option>
+            <option value="card">Credit / Debit Card</option>
+            <option value="upi">UPI / Net Banking</option>
+            <option value="cod">Cash on Delivery</option>
+          </select>
+
+          <button type="submit" class="submit-order-btn">Confirm Order</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features">
+  <div class="feature-container">
+    <div class="feature">
+      <i class="fa-solid fa-shield-halved"></i>
+      <div class="feature-text">
+        <h4>100% ORIGINAL</h4>
+        <p>Authentic & Official<br>Products</p>
+      </div>
+    </div>
+    <div class="feature">
+      <i class="fa-solid fa-medal"></i>
+      <div class="feature-text">
+        <h4>PREMIUM QUALITY</h4>
+        <p>Top Quality Materials<br>& Comfort</p>
+      </div>
+    </div>
+    <div class="feature">
+      <i class="fa-solid fa-truck-fast"></i>
+      <div class="feature-text">
+        <h4>FAST DELIVERY</h4>
+        <p>Quick & Reliable<br>Shipping</p>
+      </div>
+    </div>
+    <div class="feature">
+      <i class="fa-solid fa-lock"></i>
+      <div class="feature-text">
+        <h4>SECURE PAYMENT</h4>
+        <p>Safe & Secure<br>Transactions</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact" class="main-footer">
+  <div class="footer-content">
+    <div class="footer-logo-section">
+      <div class="logo">
+        <i class="fa-regular fa-futbol logo-icon"></i>
+        <div class="logo-text">
+          <span class="logo-top">FOOTBALL</span>
+          <span class="logo-bottom">JERSEY STORE</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-links">
+      <h4>QUICK LINKS</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#about-us">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-links">
+      <h4>CUSTOMER SERVICE</h4>
+      <ul>
+        <li><a href="#customer-service">Shipping & Delivery</a></li>
+        <li><a href="#customer-service">Returns & Exchanges</a></li>
+        <li><a href="#customer-service">FAQs</a></li>
+        <li><a href="#customer-service">Privacy Policy</a></li>
+        <li><a href="#customer-service">Terms & Conditions</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-social">
+      <h4>FOLLOW US</h4>
+      <div class="social-icons">
+        <a href="https://github.com/deon-george" target="_blank" class="social-icon gh"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/deon-george-vadakkel/" target="_blank" class="social-icon li"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Football Jersey Store. All Rights Reserved.</p>
+  </div>
+</footer>
+
+<div id="toast"></div>
+
+<!-- Order Confirmation Popup Modal Overlay -->
+<div class="popup-overlay" id="order-popup">
+  <div class="popup-card">
+    <div class="popup-icon-wrapper">
+      <i class="fa-solid fa-circle-check"></i>
+    </div>
+    <h2>Order Placed Successfully!</h2>
+    <p>Thank you for shopping with us. Your order configuration details are being verified.</p>
+    <div class="popup-meta-info">
+      <p><strong>Order ID:</strong> <span id="popup-order-id"></span></p>
+      <p><strong>Estimated Delivery:</strong> <span id="popup-delivery-date"></span></p>
+    </div>
+    <button class="close-popup-btn" id="close-popup-btn">Continue Shopping</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
