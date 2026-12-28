@@ -1,0 +1,22 @@
+{
+  "name": "fifa-hackup-groupround-portugal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Football jersey storefront with customer accounts and reviews",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "sqlite3": "^6.0.1"
+  },
+  "overrides": {
+    "tar": "^8.0.2"
+  }
+}

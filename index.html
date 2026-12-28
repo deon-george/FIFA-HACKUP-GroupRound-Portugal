@@ -21,8 +21,14 @@
   <nav class="nav-links">
     <a href="#" class="active">HOME</a>
     <a href="#about-us">ABOUT US</a>
+    <a href="#reviews">REVIEWS</a>
     <a href="#contact">CONTACT</a>
   </nav>
+  <div class="account-actions">
+    <span class="account-name" id="account-name" hidden></span>
+    <button class="auth-trigger" id="auth-trigger" type="button">SIGN IN</button>
+    <button class="auth-trigger" id="sign-out-btn" type="button" hidden>SIGN OUT</button>
+  </div>
   <a href="#order-section" class="cart-icon" style="color: inherit;">
     <i class="fa-solid fa-cart-shopping"></i>
     <span class="cart-badge">0</span>
@@ -141,6 +147,56 @@
       </div>
     </div>
   </main>
+</section>
+
+<section id="reviews" class="reviews-section">
+  <div class="reviews-container">
+    <h2>CUSTOMER REVIEWS</h2>
+    <div class="line"></div>
+    <p class="reviews-intro">Share your thoughts about a jersey or your shopping experience.</p>
+    <div class="review-layout">
+      <div class="review-form-card">
+        <h3>Write a review</h3>
+        <p id="review-signin-prompt">Sign in to share a review with other customers. <button class="inline-auth-trigger" type="button">Sign in</button></p>
+        <form id="review-form" hidden>
+          <label for="review-target">What are you reviewing?</label>
+          <select id="review-target" required>
+            <option value="manchester-city">Manchester City Jersey</option>
+            <option value="real-madrid">Real Madrid Jersey</option>
+            <option value="barcelona">FC Barcelona Jersey</option>
+            <option value="store">Overall shopping experience</option>
+          </select>
+          <label for="review-rating">Rating</label>
+          <select id="review-rating" required>
+            <option value="5">★★★★★ — Excellent</option>
+            <option value="4">★★★★☆ — Very good</option>
+            <option value="3">★★★☆☆ — Good</option>
+            <option value="2">★★☆☆☆ — Fair</option>
+            <option value="1">★☆☆☆☆ — Poor</option>
+          </select>
+          <label for="review-text">Your review</label>
+          <textarea id="review-text" rows="4" maxlength="1000" required placeholder="Tell us what you think (up to 1,000 characters)"></textarea>
+          <button class="submit-order-btn" type="submit">SUBMIT REVIEW</button>
+        </form>
+      </div>
+      <div class="review-list-card">
+        <div class="review-list-heading">
+          <h3>What customers say</h3>
+          <label class="sr-only" for="reviews-filter">Filter reviews</label>
+          <select id="reviews-filter">
+            <option value="">All reviews</option>
+            <option value="manchester-city">Manchester City Jersey</option>
+            <option value="real-madrid">Real Madrid Jersey</option>
+            <option value="barcelona">FC Barcelona Jersey</option>
+            <option value="store">Shopping experience</option>
+          </select>
+        </div>
+        <div id="reviews-list" aria-live="polite">
+          <p class="reviews-empty">Loading reviews…</p>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
 <section id="about-us" class="about-us-section">
@@ -284,6 +340,28 @@
 </footer>
 
 <div id="toast"></div>
+
+<div class="popup-overlay auth-overlay" id="auth-overlay" aria-hidden="true">
+  <div class="popup-card auth-card" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+    <button class="auth-close" id="auth-close" type="button" aria-label="Close sign-in dialog">&times;</button>
+    <h2 id="auth-title">Sign in</h2>
+    <p id="auth-description">Sign in to write a customer review.</p>
+    <div class="auth-tabs">
+      <button type="button" class="auth-tab active" data-auth-mode="login">Sign in</button>
+      <button type="button" class="auth-tab" data-auth-mode="register">Create account</button>
+    </div>
+    <form id="auth-form" class="auth-form">
+      <label id="auth-name-label" for="auth-name" hidden>Your name</label>
+      <input id="auth-name" name="name" type="text" maxlength="80" autocomplete="name" placeholder="Your name" hidden>
+      <label for="auth-email">Email address</label>
+      <input id="auth-email" name="email" type="email" maxlength="254" autocomplete="email" required>
+      <label for="auth-password">Password</label>
+      <input id="auth-password" name="password" type="password" minlength="8" autocomplete="current-password" required>
+      <button class="submit-order-btn" id="auth-submit" type="submit">Sign in</button>
+    </form>
+    <p class="auth-error" id="auth-error" role="alert" hidden></p>
+  </div>
+</div>
 
 <!-- Order Confirmation Popup Modal Overlay -->
 <div class="popup-overlay" id="order-popup">

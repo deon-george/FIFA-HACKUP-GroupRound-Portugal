@@ -9,6 +9,8 @@
 
 A modern **single-page football jersey storefront** developed using **HTML, CSS, and JavaScript**. The application showcases official football club merchandise with an interactive shopping experience, allowing users to select jersey sizes and add products to their shopping bag.
 
+The storefront also includes customer accounts and product/store reviews backed by a Node.js, Express, and SQLite API.
+
 ----
 
 🌐 Live Demo
@@ -104,6 +106,23 @@ Example:
 * HTML5
 * CSS3
 * JavaScript (ES6)
+* Node.js and Express.js
+* SQLite3
+* bcrypt password hashing
+* express-session login sessions
+
+## 🚀 Run Locally
+
+Requires Node.js 22 or newer.
+
+```bash
+npm install
+npm start
+```
+
+Open http://localhost:3000. The SQLite database (including persisted login sessions) is created in the ignored `data/` directory. Customers can create an account or sign in, submit one 1–5 star review per product and one overall shopping review, and view/filter customer reviews.
+
+For production, set a long random `SESSION_SECRET` environment variable and serve the site over HTTPS. The session cookie is HTTP-only, same-site, and marked secure in production.
 
 ---
 
